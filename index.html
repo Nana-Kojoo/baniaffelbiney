@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aster Legal Chambers — Attorneys, Solicitors &amp; Legal Consultants, Accra</title>
+<meta name="description" content="Aster Legal Chambers provides considered legal guidance for businesses, institutions, and individuals in Accra, Ghana. Explore our practice areas and request a consultation." />
+<meta name="theme-color" content="#142638" />
+<meta property="og:title" content="Aster Legal Chambers — Attorneys, Solicitors &amp; Legal Consultants" />
+<meta property="og:description" content="Considered legal guidance for businesses, institutions, and individuals in Accra, Ghana." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23142638'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23A58A60' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --navy: #142638;
+    --charcoal: #242629;
+    --ivory: #f8f6f1;
+    --stone: #e9e5dc;
+    --white: #ffffff;
+    --bronze: #a58a60;      /* decorative lines, text on navy */
+    --bronze-ink: #876a40;  /* small text on light backgrounds (AA contrast) */
+    --gray: #62676c;
+    --border: #e5e1d9;
+    --error: #b04a3a;
+    --max: 1240px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+  body {
+    margin: 0; background: var(--white); color: var(--charcoal);
+    font-family: "Inter", system-ui, sans-serif; font-size: 1rem; line-height: 1.6;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; cursor: pointer; }
+  ::selection { background: var(--bronze); color: #fff; }
+  :focus-visible { outline: 2px solid var(--bronze); outline-offset: 3px; }
+  main:focus { outline: none; }
+
+  h1, h2, h3, h4 { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; line-height: 1.15; color: var(--navy); margin: 0; letter-spacing: -0.01em; }
+  h1 { font-size: clamp(2.4rem, 5vw, 4rem); }
+  h2 { font-size: clamp(1.9rem, 3.5vw, 2.75rem); }
+  h3 { font-size: clamp(1.3rem, 2vw, 1.6rem); }
+  p { margin: 0; }
+
+  .eyebrow { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--bronze-ink); margin: 0; }
+  .lead { font-size: 1.125rem; line-height: 1.7; color: var(--gray); }
+  .muted { color: var(--gray); }
+
+  .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+  @media (min-width: 640px) { .container { padding: 0 2rem; } }
+  @media (min-width: 1024px) { .container { padding: 0 3rem; } }
+
+  .section { padding: 5rem 0; }
+  @media (min-width: 900px) { .section { padding: 6.5rem 0; } }
+  .section--ivory { background: var(--ivory); }
+  .section-head { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 3rem; }
+  .section-head h2 { max-width: 22ch; }
+  .section-head .lead { max-width: 60ch; }
+  .section-foot { margin-top: 2.5rem; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+    padding: 0.95rem 1.5rem; font-size: 0.875rem; font-weight: 500; letter-spacing: 0.01em;
+    border: 1px solid transparent; transition: background 0.2s, color 0.2s, border-color 0.2s;
+    text-align: center; line-height: 1; white-space: nowrap;
+  }
+  .btn--primary { background: var(--navy); color: var(--ivory); }
+  .btn--primary:hover { background: var(--charcoal); }
+  .btn--primary:disabled { opacity: 0.6; cursor: wait; }
+  .btn--secondary { border-color: var(--navy); color: var(--navy); background: transparent; }
+  .btn--secondary:hover { background: var(--navy); color: var(--ivory); }
+  .btn--inverse { background: var(--ivory); color: var(--navy); }
+  .btn--inverse:hover { background: #fff; }
+  .btn--outline-light { border-color: rgba(248, 246, 241, 0.5); color: var(--ivory); background: transparent; }
+  .btn--outline-light:hover { border-color: var(--ivory); background: rgba(248, 246, 241, 0.08); }
+
+  .link {
+    display: inline-flex; align-items: center; gap: 0.35rem;
+    color: var(--navy); font-size: 0.9rem; font-weight: 500;
+    border-bottom: 1px solid rgba(20, 38, 56, 0.25); padding-bottom: 2px;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  .link::after { content: "→"; transition: transform 0.2s; }
+  .link:hover { color: var(--bronze-ink); border-color: var(--bronze); }
+  .link:hover::after { transform: translateX(3px); }
+  .link--plain::after { content: none; }
+
+  /* HEADER */
+  .header {
+    position: sticky; top: 0; z-index: 40; padding: 1rem 0;
+    background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    transition: box-shadow 0.25s ease;
+  }
+  .header.is-scrolled { box-shadow: 0 2px 16px rgba(20, 38, 56, 0.07); }
+  .header__inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+  .brand { display: flex; align-items: baseline; gap: 0.75rem; }
+  .brand__name { font-family: "DM Serif Display", Georgia, serif; font-size: 1.6rem; line-height: 1; color: var(--navy); letter-spacing: -0.01em; }
+  .brand__descriptor { font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gray); }
+  @media (max-width: 640px) { .header .brand__descriptor { display: none; } }
+
+  .nav-desktop { display: none; align-items: center; gap: 1.75rem; }
+  .nav-desktop a { position: relative; white-space: nowrap; font-size: 0.875rem; color: var(--gray); transition: color 0.2s; }
+  .nav-desktop a:hover { color: var(--navy); }
+  .nav-desktop a.is-active { color: var(--navy); font-weight: 500; }
+  .nav-desktop a.is-active::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 1px; background: var(--bronze); }
+
+  .header__actions { display: none; align-items: center; gap: 1.5rem; }
+  .header__phone { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--gray); white-space: nowrap; }
+  .header__phone:hover { color: var(--navy); }
+  @media (min-width: 1100px) { .nav-desktop, .header__actions { display: flex; } }
+  @media (min-width: 1100px) and (max-width: 1380px) { .header__phone { display: none; } }
+
+  .mobile-trigger { display: inline-flex; align-items: center; gap: 0.5rem; background: none; border: 0; padding: 0.5rem 0; color: var(--navy); font-size: 0.9rem; font-weight: 500; }
+  @media (min-width: 1100px) { .mobile-trigger { display: none; } }
+
+  .mobile-menu { position: fixed; inset: 0; background: #fff; z-index: 50; display: none; flex-direction: column; overflow-y: auto; }
+  .mobile-menu.is-open { display: flex; }
+  .mobile-menu__top { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.25rem; border-bottom: 1px solid var(--border); }
+  .mobile-menu__close { background: none; border: 0; padding: 0.5rem 0; color: var(--navy); display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.875rem; }
+  .mobile-menu nav { display: flex; flex-direction: column; padding: 1rem 1.25rem; }
+  .mobile-menu nav a { padding: 1rem 0; border-bottom: 1px solid var(--border); color: var(--navy); font-family: "DM Serif Display", Georgia, serif; font-size: 1.5rem; }
+  .mobile-menu nav a.is-active { color: var(--bronze-ink); }
+  .mobile-menu__cta { padding: 1.5rem 1.25rem; display: flex; flex-direction: column; align-items: flex-start; gap: 1.25rem; }
+  .mobile-menu__cta .btn { align-self: stretch; }
+
+  /* HERO */
+  .hero { background: var(--ivory); border-bottom: 1px solid var(--border); }
+  .hero__grid { display: grid; grid-template-columns: 1fr; }
+  @media (min-width: 900px) { .hero__grid { grid-template-columns: 1.1fr 1fr; min-height: min(680px, calc(100vh - 70px)); } }
+  .hero__content { padding: 4rem 1.25rem; display: flex; flex-direction: column; justify-content: center; gap: 1.75rem; max-width: 660px; }
+  @media (min-width: 640px) { .hero__content { padding: 5rem 2rem; } }
+  @media (min-width: 900px) { .hero__content { padding: 5rem 3rem; justify-self: end; } }
+  .hero__actions { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 0.5rem; }
+  .hero__media { position: relative; min-height: 420px; background: var(--navy); overflow: hidden; }
+  .hero__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+  @media (min-width: 900px) { .hero__media img { object-fit: cover; } }
+  .hero__meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); margin-top: 0.5rem; font-size: 0.8rem; color: var(--gray); letter-spacing: 0.02em; }
+  .hero__meta span + span::before { content: "·"; margin-right: 1.5rem; color: var(--bronze); }
+
+  /* TRUST STRIP */
+  .trust { background: var(--navy); color: var(--ivory); }
+  .trust__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-top: 1.75rem; padding-bottom: 1.75rem; }
+  .trust__label { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--bronze); }
+  .trust__items { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; font-family: "DM Serif Display", Georgia, serif; font-size: 1.1rem; color: var(--ivory); }
+
+  /* ABOUT */
+  .about { display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: center; }
+  @media (min-width: 900px) { .about { grid-template-columns: 1fr 1fr; gap: 5rem; } }
+  .about__media { aspect-ratio: 4 / 5; overflow: hidden; background: var(--stone); }
+  .about__media img { width: 100%; height: 100%; object-fit: cover; }
+  .about__body { display: flex; flex-direction: column; gap: 1.25rem; max-width: 560px; }
+  .about__body .link { align-self: flex-start; margin-top: 0.5rem; }
+
+  /* AUDIENCES */
+  .audience-grid { display: grid; grid-template-columns: 1fr; gap: 2.5rem; }
+  @media (min-width: 860px) { .audience-grid { grid-template-columns: repeat(3, 1fr); gap: 3rem; } }
+  .audience { border-top: 2px solid var(--bronze); padding-top: 1.5rem; display: flex; flex-direction: column; gap: 0.75rem; }
+  .audience p { color: var(--gray); font-size: 0.95rem; }
+
+  /* PRACTICE GRID — open-edged grid: borders between cells only */
+  .practice-grid { display: grid; grid-template-columns: 1fr; border-top: 1px solid var(--border); }
+  @media (min-width: 720px) { .practice-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1080px) { .practice-grid { grid-template-columns: repeat(4, 1fr); } }
+  .practice-card {
+    display: flex; flex-direction: column; gap: 0.9rem;
+    padding: 2rem 1.5rem; border-bottom: 1px solid var(--border);
+    transition: background 0.2s; color: inherit;
+  }
+  @media (min-width: 720px) and (max-width: 1079px) { .practice-card:nth-child(2n+1) { border-right: 1px solid var(--border); } }
+  @media (min-width: 1080px) { .practice-card:not(:nth-child(4n)) { border-right: 1px solid var(--border); } }
+  .practice-card:hover { background: var(--white); }
+  .section:not(.section--ivory) .practice-card:hover { background: var(--ivory); }
+  .practice-card__number { font-family: "DM Serif Display", Georgia, serif; font-size: 0.95rem; color: var(--bronze-ink); }
+  .practice-card__title { font-family: "DM Serif Display", Georgia, serif; font-size: 1.3rem; color: var(--navy); line-height: 1.25; }
+  .practice-card__summary { font-size: 0.875rem; color: var(--gray); line-height: 1.6; }
+  .practice-card__arrow { margin-top: auto; padding-top: 0.5rem; color: var(--bronze); font-size: 1.1rem; transition: transform 0.25s; }
+  .practice-card:hover .practice-card__arrow { transform: translateX(4px); }
+
+  /* PRINCIPLES */
+  .principles { display: grid; grid-template-columns: 1fr; border-top: 1px solid var(--border); }
+  @media (min-width: 760px) { .principles { grid-template-columns: repeat(2, 1fr); } }
+  .principle { padding: 2.25rem 0; border-bottom: 1px solid var(--border); display: flex; flex-direction: column; gap: 0.75rem; }
+  @media (min-width: 760px) {
+    .principle { padding: 2.5rem 2.5rem 2.5rem 0; }
+    .principle:nth-child(2n) { padding: 2.5rem 0 2.5rem 2.5rem; }
+    .principle:nth-child(2n+1) { border-right: 1px solid var(--border); }
+  }
+  .principle__number { font-family: "DM Serif Display", Georgia, serif; font-size: 0.95rem; color: var(--bronze-ink); }
+  .principle h3 { font-size: 1.45rem; }
+  .principle p { color: var(--gray); font-size: 0.95rem; max-width: 48ch; }
+
+  /* TEAM */
+  .team-grid { display: grid; grid-template-columns: 1fr; gap: 2.5rem; }
+  @media (min-width: 640px) { .team-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 960px) { .team-grid { grid-template-columns: repeat(3, 1fr); } }
+  .team-card { display: flex; flex-direction: column; gap: 0.4rem; color: inherit; }
+  .team-card__photo { aspect-ratio: 4 / 5; overflow: hidden; background: var(--stone); margin-bottom: 0.75rem; }
+  .team-card__photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+  .team-card:hover .team-card__photo img { transform: scale(1.03); }
+  .team-card__name { font-family: "DM Serif Display", Georgia, serif; font-size: 1.35rem; color: var(--navy); transition: color 0.2s; }
+  .team-card:hover .team-card__name { color: var(--bronze-ink); }
+  .team-card__title { font-size: 0.875rem; color: var(--gray); }
+  .team-card__areas { font-size: 0.78rem; color: var(--bronze-ink); }
+
+  /* INSIGHTS */
+  .insights-grid { display: grid; grid-template-columns: 1fr; gap: 3rem; }
+  @media (min-width: 720px) { .insights-grid { grid-template-columns: repeat(2, 1fr); gap: 2.5rem; } }
+  @media (min-width: 1000px) { .insights-grid { grid-template-columns: repeat(3, 1fr); } }
+  .insight-card { display: flex; flex-direction: column; gap: 0.85rem; color: inherit; }
+  .insight-card__image { aspect-ratio: 4 / 3; overflow: hidden; background: var(--stone); margin-bottom: 0.4rem; }
+  .insight-card__image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+  .insight-card:hover .insight-card__image img { transform: scale(1.03); }
+  .insight-card__category { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bronze-ink); }
+  .insight-card__title { font-family: "DM Serif Display", Georgia, serif; font-size: 1.4rem; line-height: 1.3; color: var(--navy); transition: color 0.2s; }
+  .insight-card:hover .insight-card__title { color: var(--bronze-ink); }
+  .insight-card__summary { color: var(--gray); font-size: 0.9rem; }
+  .insight-card__meta { font-size: 0.78rem; color: var(--gray); }
+
+  /* CTA */
+  .cta { background: var(--navy); color: var(--ivory); text-align: center; padding: 5.5rem 0; }
+  .cta .eyebrow { color: var(--bronze); margin-bottom: 1.25rem; }
+  .cta h2 { color: var(--ivory); max-width: 20ch; margin: 0 auto 1.25rem; }
+  .cta p:not(.eyebrow) { max-width: 52ch; margin: 0 auto 2.25rem; color: #c8c8c4; }
+  .cta__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem; }
+
+  /* LOCATION */
+  .location { display: grid; grid-template-columns: 1fr; gap: 3rem; }
+  @media (min-width: 900px) { .location { grid-template-columns: 1fr 1.3fr; gap: 4rem; } }
+  .location__info { display: flex; flex-direction: column; gap: 1.75rem; }
+  .location__block h3 { font-family: "Inter", sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--bronze-ink); margin-bottom: 0.6rem; }
+  .location__block p { color: var(--charcoal); font-size: 0.95rem; line-height: 1.7; }
+  .location__block a { color: var(--navy); }
+  .location__block a:hover { color: var(--bronze-ink); }
+  .location__map { aspect-ratio: 4 / 3; min-height: 320px; background: var(--stone); border: 1px solid var(--border); overflow: hidden; }
+  .location__map iframe { width: 100%; height: 100%; border: 0; display: block; filter: grayscale(0.35); }
+
+  /* PAGE HEADER */
+  .page-header { padding: 4rem 0 3.5rem; border-bottom: 1px solid var(--border); background: var(--ivory); }
+  @media (min-width: 900px) { .page-header { padding: 5rem 0 4rem; } }
+  .page-header .eyebrow { margin-bottom: 1rem; }
+  .page-header h1 { max-width: 22ch; }
+  .page-header .lead { margin-top: 1.25rem; max-width: 60ch; }
+  .page-header__meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; margin-top: 1.5rem; font-size: 0.85rem; color: var(--gray); }
+  .page-header__meta span + span::before { content: "·"; margin-right: 1rem; color: var(--bronze); }
+  .breadcrumb { font-size: 0.8rem; color: var(--gray); margin-bottom: 1.5rem; }
+  .breadcrumb a { color: var(--gray); border-bottom: 1px solid transparent; }
+  .breadcrumb a:hover { color: var(--navy); border-color: currentColor; }
+  .breadcrumb__sep { margin: 0 0.6rem; color: var(--bronze); }
+
+  /* DETAIL LAYOUTS */
+  .detail-layout { display: grid; grid-template-columns: 1fr; gap: 3rem; padding: 4rem 0 5rem; }
+  @media (min-width: 960px) { .detail-layout { grid-template-columns: 2fr 1fr; gap: 5rem; } }
+  .detail-body { display: flex; flex-direction: column; gap: 1.5rem; max-width: 68ch; }
+  .detail-body h2 { font-size: clamp(1.6rem, 2.6vw, 2rem); margin-top: 1rem; }
+  .detail-body p { font-size: 1.02rem; line-height: 1.75; }
+  .detail-body ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--border); }
+  .detail-body li { padding: 0.85rem 0 0.85rem 1.75rem; border-bottom: 1px solid var(--border); position: relative; }
+  .detail-body li::before { content: ""; position: absolute; left: 0; top: 1.45rem; width: 0.85rem; height: 1px; background: var(--bronze); }
+  .detail-sidebar { display: flex; flex-direction: column; gap: 1.5rem; }
+  @media (min-width: 960px) { .detail-sidebar { position: sticky; top: 6rem; align-self: start; } }
+  .sidebar-card { border: 1px solid var(--border); padding: 1.75rem; }
+  .sidebar-card--navy { background: var(--navy); border-color: var(--navy); }
+  .sidebar-card--navy h3 { color: var(--bronze); }
+  .sidebar-card--navy p { color: #c8c8c4; margin-bottom: 1.25rem; }
+  .sidebar-card h3, .label-heading { font-family: "Inter", sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--bronze-ink); margin-bottom: 1rem; }
+  .sidebar-card p { color: var(--gray); font-size: 0.9rem; line-height: 1.6; }
+  .sidebar-list { display: flex; flex-direction: column; }
+  .sidebar-list a { color: var(--navy); font-size: 0.92rem; padding: 0.65rem 0; border-bottom: 1px solid var(--border); transition: color 0.2s; }
+  .sidebar-list a:last-child { border-bottom: 0; }
+  .sidebar-list a:hover { color: var(--bronze-ink); }
+
+  /* PROFILE */
+  .profile { display: grid; grid-template-columns: 1fr; gap: 3rem; padding: 4rem 0 5rem; }
+  @media (min-width: 900px) { .profile { grid-template-columns: minmax(0, 380px) 1fr; gap: 5rem; align-items: start; } }
+  .profile__photo { aspect-ratio: 4 / 5; overflow: hidden; background: var(--stone); max-width: 380px; }
+  .profile__photo img { width: 100%; height: 100%; object-fit: cover; }
+  .profile .sidebar-list { max-width: 32rem; border-top: 1px solid var(--border); }
+  .profile .sidebar-list a:last-child { border-bottom: 1px solid var(--border); }
+
+  /* ARTICLE / LEGAL TEXT */
+  .article-layout { max-width: 720px; margin: 0 auto; padding: 4rem 0 5rem; }
+  .article-body { display: flex; flex-direction: column; gap: 1.4rem; }
+  .article-body h2 { font-size: clamp(1.5rem, 2.4vw, 1.85rem); margin-top: 1.25rem; }
+  .article-body p { font-size: 1.05rem; line-height: 1.8; }
+  .article-body > p:first-child { font-size: 1.2rem; color: var(--navy); }
+  .article-body a { color: var(--navy); border-bottom: 1px solid var(--bronze); }
+  .article-author { display: flex; align-items: center; gap: 1rem; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+  .article-author img { width: 56px; height: 56px; object-fit: cover; border-radius: 50%; }
+  .article-author__name { font-family: "DM Serif Display", Georgia, serif; font-size: 1.15rem; color: var(--navy); }
+  .article-author__title { font-size: 0.82rem; color: var(--gray); }
+  .disclaimer-box { margin-top: 2rem; padding: 1.25rem 1.5rem; background: var(--ivory); border-left: 3px solid var(--bronze); font-size: 0.875rem; color: var(--gray); }
+
+  /* FORM */
+  .form-layout { display: grid; grid-template-columns: 1fr; gap: 4rem; padding: 4rem 0 5rem; }
+  @media (min-width: 960px) { .form-layout { grid-template-columns: 1.15fr 1fr; gap: 5rem; } }
+  .form-intro { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.5rem; }
+  .form { display: flex; flex-direction: column; gap: 1.25rem; }
+  .field { display: flex; flex-direction: column; gap: 0.4rem; }
+  .field label { font-size: 0.8rem; font-weight: 500; color: var(--navy); letter-spacing: 0.02em; }
+  .field label .req { color: var(--bronze-ink); }
+  .field label .optional { color: var(--gray); font-weight: 400; }
+  .field input, .field select, .field textarea {
+    font: inherit; font-size: 0.95rem; padding: 0.8rem 0.9rem;
+    border: 1px solid #d6d1c6; border-radius: 0; background: #fff; color: var(--charcoal);
+    transition: border-color 0.2s, box-shadow 0.2s; width: 100%;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--bronze); box-shadow: 0 0 0 3px rgba(165, 138, 96, 0.18); }
+  .field textarea { min-height: 140px; resize: vertical; }
+  .field-row { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  @media (min-width: 640px) { .field-row { grid-template-columns: 1fr 1fr; } }
+  .field-error { color: var(--error); font-size: 0.78rem; display: none; }
+  .field.has-error input, .field.has-error select, .field.has-error textarea { border-color: var(--error); }
+  .field.has-error .field-error { display: block; }
+  .notice { font-size: 0.82rem; color: var(--gray); line-height: 1.6; padding: 0.9rem 1rem; background: var(--ivory); border-left: 2px solid var(--bronze); margin-bottom: 1.5rem; }
+  .form-status { padding: 1rem 1.25rem; font-size: 0.9rem; display: none; margin-bottom: 1.25rem; }
+  .form-status.is-success { display: block; background: #eef3ec; border-left: 3px solid #4d7c4a; color: #2f4a2d; }
+  .form-status.is-error { display: block; background: #f6eeec; border-left: 3px solid var(--error); color: #7a2f24; }
+  .checkbox-row { display: flex; gap: 0.75rem; align-items: flex-start; }
+  .checkbox-row input { width: auto; margin-top: 4px; accent-color: var(--navy); }
+  .checkbox-row label { font-size: 0.85rem; font-weight: 400; color: var(--gray); line-height: 1.55; letter-spacing: 0; }
+
+  .contact-info { display: flex; flex-direction: column; gap: 2rem; }
+  @media (min-width: 960px) { .contact-info { padding: 2.5rem; background: var(--ivory); align-self: start; } }
+  .contact-info__block p { color: var(--charcoal); font-size: 0.95rem; line-height: 1.7; }
+  .contact-info__block a { color: var(--navy); }
+  .contact-info__block a:hover { color: var(--bronze-ink); }
+  .contact-info .location__map { min-height: 240px; margin-bottom: 1rem; }
+
+  /* FOOTER */
+  .footer { background: var(--ivory); border-top: 1px solid var(--border); }
+  .footer__grid { display: grid; grid-template-columns: 1fr; gap: 2.5rem; padding: 4rem 0; }
+  @media (min-width: 640px) { .footer__grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .footer__grid { grid-template-columns: 1.4fr 1fr 1.2fr 1.1fr; gap: 3rem; } }
+  .footer__brand .brand__name { display: block; margin-bottom: 0.5rem; }
+  .footer__brand .brand__descriptor { display: block; margin-bottom: 1.25rem; }
+  .footer__brand p { font-size: 0.9rem; color: var(--gray); line-height: 1.7; max-width: 30ch; }
+  .footer__heading { font-family: "Inter", sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--bronze-ink); margin-bottom: 1.1rem; }
+  .footer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.7rem; }
+  .footer ul a, .footer address a { font-size: 0.875rem; color: var(--gray); transition: color 0.2s; }
+  .footer ul a:hover, .footer address a:hover { color: var(--navy); }
+  .footer address { font-style: normal; font-size: 0.875rem; color: var(--gray); line-height: 1.8; }
+  .footer__cta { margin-top: 1.25rem; }
+  .footer__bottom { border-top: 1px solid var(--border); padding: 1.5rem 0; }
+  .footer__bottom-inner { display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.78rem; color: var(--gray); }
+  @media (min-width: 760px) { .footer__bottom-inner { flex-direction: row; justify-content: space-between; align-items: center; } }
+  .footer__bottom-nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+  .footer__bottom-nav a:hover { color: var(--navy); }
+
+  /* UTIL */
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  .skip-link:focus { position: fixed; top: 1rem; left: 1rem; width: auto; height: auto; padding: 0.75rem 1rem; margin: 0; background: var(--navy); color: var(--ivory); clip: auto; z-index: 100; }
+
+  /* 404 */
+  .error-page { min-height: 60vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 1.5rem; padding: 5rem 1.25rem; }
+  .error-page h1 { font-size: clamp(4rem, 10vw, 7rem); }
+</style>
+</head>
+<body>
+
+<a href="#main" class="sr-only skip-link" id="skip-link">Skip to content</a>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#/" class="brand" aria-label="Aster Legal Chambers home">
+      <span class="brand__name">Aster</span>
+      <span class="brand__descriptor">Legal Chambers</span>
+    </a>
+
+    <nav class="nav-desktop" aria-label="Primary" id="nav-desktop"></nav>
+
+    <div class="header__actions">
+      <a href="tel:+233300000000" class="header__phone">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>+233 30 000 0000</span>
+      </a>
+      <a href="#/contact" class="btn btn--primary">Request a Consultation</a>
+    </div>
+
+    <button class="mobile-trigger" id="mobile-trigger" aria-expanded="false" aria-controls="mobile-menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <span>Menu</span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu">
+  <div class="mobile-menu__top">
+    <span class="brand__name">Aster</span>
+    <button class="mobile-menu__close" id="mobile-close">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <span>Close</span>
+    </button>
+  </div>
+  <nav id="mobile-nav" aria-label="Mobile"></nav>
+  <div class="mobile-menu__cta">
+    <a href="tel:+233300000000" class="link link--plain">+233 30 000 0000</a>
+    <a href="#/contact" class="btn btn--primary">Request a Consultation</a>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main id="main" tabindex="-1"></main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <span class="brand__name">Aster Legal Chambers</span>
+        <span class="brand__descriptor">Attorneys, Solicitors &amp; Legal Consultants</span>
+        <p>Considered legal guidance for businesses, institutions, and individuals. Accra, Ghana.</p>
+      </div>
+      <div>
+        <h2 class="footer__heading">Explore</h2>
+        <ul id="footer-explore"></ul>
+      </div>
+      <div>
+        <h2 class="footer__heading">Legal Services</h2>
+        <ul id="footer-services"></ul>
+      </div>
+      <div>
+        <h2 class="footer__heading">Get in Touch</h2>
+        <address>
+          <a href="tel:+233300000000">+233 30 000 0000</a><br>
+          <a href="mailto:enquiries@asterlegal.example">enquiries@asterlegal.example</a><br>
+          Suite 4, Ridge Tower<br>
+          Ridge, Accra, Ghana
+        </address>
+        <p class="footer__cta"><a href="#/contact" class="link">Request a Consultation</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p id="copyright"></p>
+      <p>The content of this website is for general information only and does not constitute legal advice.</p>
+      <nav class="footer__bottom-nav" aria-label="Legal">
+        <a href="#/privacy">Privacy Policy</a>
+        <a href="#/disclaimer">Legal Disclaimer</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   CONTENT & CONFIG
+
+   Before launch:
+   - Replace the phone number, email, and address (also hard-coded in the
+     header, mobile menu, and footer markup above).
+   - TEAM profiles are sample personas: replace names, roles, and bios with
+     verified details, and swap the monogram images for real portraits.
+   - ARTICLES are sample notes: have them reviewed before publication.
+   - Privacy Policy and Legal Disclaimer are starter text: have them reviewed.
+   - The enquiry form runs in demo mode: connect it in initForm().
+   ========================================================= */
+const FIRM = {
+  name: "Aster Legal Chambers",
+  descriptor: "Attorneys, Solicitors & Legal Consultants",
+  phone: "+233 30 000 0000",
+  phoneHref: "tel:+233300000000",
+  email: "enquiries@asterlegal.example",
+  address: {
+    line1: "Suite 4, Ridge Tower",
+    line2: "Ridge, Accra",
+    country: "Ghana",
+  },
+  hours: [
+    { days: "Monday – Friday", hours: "8:30 AM – 5:30 PM" },
+    { days: "Saturday", hours: "By appointment" },
+    { days: "Sunday", hours: "Closed" },
+  ],
+  map: {
+    embedUrl: "https://www.google.com/maps?q=Ridge,Accra,Ghana&output=embed",
+    directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=Ridge%2C%20Accra%2C%20Ghana",
+  },
+  nav: [
+    { label: "Home", path: "/" },
+    { label: "Our Firm", path: "/about" },
+    { label: "Practice Areas", path: "/practice-areas" },
+    { label: "Our People", path: "/people" },
+    { label: "Insights", path: "/insights" },
+    { label: "Contact", path: "/contact" },
+  ],
+};
+
+const PRINCIPLES = [
+  ["01","Clear Communication","We explain legal issues in accessible language and help clients understand their available options."],
+  ["02","Careful Preparation","We approach each matter with attention to detail, appropriate research, and considered analysis."],
+  ["03","Commercial Awareness","We recognise that legal decisions often affect business operations, financial commitments, and long-term plans."],
+  ["04","Professional Discretion","We approach sensitive information and client matters with the confidentiality and care required by professional obligations."],
+];
+
+const PRACTICE_AREAS = [
+  { slug:"corporate-commercial", number:"01", title:"Corporate and Commercial Law",
+    summary:"Legal support for businesses navigating commercial agreements, business operations, corporate governance, and transactions.",
+    intro:"We advise companies and their directors on the legal questions that arise in the ordinary course of business and at moments of significant change — from routine commercial contracts to corporate reorganisations and transactions.",
+    matters:["Commercial contracts and terms of business","Corporate governance and board advisory","Shareholder and partnership arrangements","Business formation and structuring","Mergers, acquisitions, and disposals"],
+    approach:"We begin by understanding the commercial objective behind each transaction, then work to align the legal structure with that objective. Our advice is practical, written in plain language, and delivered with the timelines that business decisions demand.",
+    related:["banking-finance","employment-labour","regulatory-compliance"] },
+  { slug:"dispute-resolution", number:"02", title:"Dispute Resolution and Litigation",
+    summary:"Representation and advisory support in the management and resolution of legal disputes.",
+    intro:"Disputes carry commercial and personal consequences beyond the courtroom. We advise clients on the resolution of legal disputes, with an emphasis on early assessment, considered strategy, and, where appropriate, negotiated settlement.",
+    matters:["Commercial and contractual disputes","Pre-action advice and negotiation","Court proceedings and alternative dispute resolution","Enforcement of judgments","Risk assessment and dispute avoidance"],
+    approach:"We assess the strengths and weaknesses of a matter candidly at the outset, then advise on the most appropriate route to resolution. Our clients understand the likely costs, timelines, and outcomes before proceedings are commenced.",
+    related:["corporate-commercial","property-real-estate"] },
+  { slug:"property-real-estate", number:"03", title:"Property and Real Estate",
+    summary:"Guidance on property transactions, lease arrangements, title-related matters, and real estate documentation.",
+    intro:"Property is often among the most significant commitments a client makes. We advise purchasers, vendors, landlords, tenants, and developers on the legal aspects of property transactions and documentation in Ghana.",
+    matters:["Sale and purchase of land and buildings","Commercial and residential leases","Title investigation and due diligence","Property development and construction contracts","Landlord and tenant matters"],
+    approach:"We treat due diligence as the foundation of every property matter. Our advice identifies the legal risks in a transaction before commitment, and structures the documentation to protect the client's position.",
+    related:["corporate-commercial","family-private-client"] },
+  { slug:"banking-finance", number:"04", title:"Banking and Finance",
+    summary:"Legal advisory support relating to financing arrangements, commercial transactions, and financial documentation.",
+    intro:"We advise borrowers, lenders, and investors on the legal documentation and regulatory considerations that underpin financing arrangements and commercial transactions.",
+    matters:["Loan and security documentation","Secured lending and collateral review","Project and structured finance support","Regulatory considerations for financial transactions","Enforcement of security"],
+    approach:"Financing arrangements require precision in documentation and a clear understanding of the commercial allocation of risk. We work closely with clients and their advisers to ensure agreements are properly drafted, negotiated, and understood.",
+    related:["corporate-commercial","regulatory-compliance"] },
+  { slug:"employment-labour", number:"05", title:"Employment and Labour Law",
+    summary:"Guidance on employment relationships, workplace policies, contractual matters, and labour-related disputes.",
+    intro:"Employment relationships sit at the intersection of legal obligation and workplace practice. We advise employers and senior employees on the legal questions that arise in hiring, managing, and ending employment.",
+    matters:["Employment contracts and executive agreements","Workplace policies and handbooks","Termination, redundancy, and settlement","Labour dispute resolution","Restrictive covenants and confidentiality"],
+    approach:"We help clients understand the legal framework governing their employment relationships, and we advise on documentation and process so that workplace decisions are made on a sound legal footing.",
+    related:["corporate-commercial","dispute-resolution"] },
+  { slug:"family-private-client", number:"06", title:"Family and Private Client Services",
+    summary:"Confidential legal assistance concerning family, succession, estate-planning, and private-client matters.",
+    intro:"Private client matters call for discretion, sensitivity, and a clear understanding of the client's circumstances. We advise individuals and families on the legal aspects of personal and family affairs.",
+    matters:["Wills and estate planning","Probate and administration of estates","Family arrangements and agreements","Succession planning","Trusts and private wealth structures"],
+    approach:"We approach private client matters with the confidentiality and care that personal and family circumstances require. Our advice is measured, clear, and mindful of the relationships involved.",
+    related:["property-real-estate","corporate-commercial"] },
+  { slug:"intellectual-property", number:"07", title:"Intellectual Property",
+    summary:"Advisory services concerning trademarks, copyright, brand protection, and related intellectual property matters.",
+    intro:"Brands, creative works, and proprietary information are among a business's most valuable assets. We advise on the identification, protection, and enforcement of intellectual property rights.",
+    matters:["Trademark registration and portfolio advice","Copyright and licensing","Brand protection and enforcement","Confidentiality and trade secrets","IP aspects of commercial transactions"],
+    approach:"We help clients understand the intellectual property they own, the steps required to protect it, and the legal options available when rights are challenged or infringed.",
+    related:["corporate-commercial","regulatory-compliance"] },
+  { slug:"regulatory-compliance", number:"08", title:"Regulatory and Compliance Advisory",
+    summary:"Assistance with understanding applicable regulatory requirements, compliance obligations, and business risk.",
+    intro:"Regulated businesses operate within a framework of legal obligations that change over time. We advise clients on understanding their regulatory position and managing compliance risk.",
+    matters:["Regulatory due diligence and gap assessment","Compliance policies and procedures","Licensing and regulatory engagement","Sector-specific regulatory advice","Risk assessment and governance"],
+    approach:"We translate regulatory requirements into practical obligations that businesses can understand and implement. Our advice is proportionate to the scale and nature of the client's operations.",
+    related:["corporate-commercial","banking-finance"] },
+];
+
+const TEAM = [
+  { slug:"nana-mensah", name:"Nana A. Mensah", title:"Partner — Corporate & Commercial",
+    practiceAreas:["corporate-commercial","banking-finance"],
+    bio:[
+      "Nana advises companies, directors, and investors on commercial transactions, corporate governance, and business structuring.",
+      "Clients value a practical, commercially minded approach and clear, timely advice on matters ranging from day-to-day contracts to significant transactions and financing arrangements.",
+    ] },
+  { slug:"adjoa-owusu-bonsu", name:"Adjoa Owusu-Bonsu", title:"Partner — Dispute Resolution",
+    practiceAreas:["dispute-resolution","employment-labour"],
+    bio:[
+      "Adjoa advises on commercial disputes, employment matters, and the negotiated resolution of legal conflicts.",
+      "Her practice emphasises early, candid assessment of each matter and a resolution strategy that reflects the client's commercial and personal priorities.",
+    ] },
+  { slug:"kwame-asante", name:"Kwame Asante", title:"Associate — Property & Private Client",
+    practiceAreas:["property-real-estate","family-private-client"],
+    bio:[
+      "Kwame advises on property transactions, title investigation, and private client affairs, including wills and estate planning.",
+      "He works closely with individuals and families to ensure that significant personal and property decisions rest on careful due diligence and clear documentation.",
+    ] },
+];
+
+/* Article bodies: plain strings are paragraphs; strings starting with "## " are subheadings. */
+const ARTICLES = [
+  { slug:"commercial-lease-considerations", category:"Property",
+    title:"Key Considerations Before Signing a Commercial Lease in Ghana",
+    summary:"A commercial lease commits a business to significant obligations. This note outlines the legal questions worth resolving before signature.",
+    date:"2025-03-12", readingTime:"4 min read", author:"kwame-asante",
+    body:[
+      "A commercial lease is more than an agreement about rent. It allocates responsibility for repair, insurance, and reinstatement, and it can constrain a business's flexibility for years. Understanding these terms before signature is essential.",
+      "## Term, renewal, and rent review",
+      "Parties should be clear about the length of the term, whether the tenant has any right to renew, and the basis on which rent may be reviewed. Where rent is payable in advance for an extended period, the consequences of early termination deserve particular attention.",
+      "## Repair and service charges",
+      "Repairing obligations determine who bears the cost of maintaining the premises. Service charge provisions can materially affect the overall cost of occupation, and tenants should understand what is recoverable and how it is calculated.",
+      "## Use, alterations, and assignment",
+      "A lease will usually restrict how the premises may be used and whether they may be altered, assigned, or sublet. These restrictions should be checked against the business's current plans and its likely needs over the life of the lease.",
+      "## Before you sign",
+      "The landlord's title to grant the lease should be confirmed, and the documentation reviewed by a qualified legal professional before commitment. Issues are far easier to resolve at the negotiation stage than after the lease has been signed.",
+    ] },
+  { slug:"role-of-contracts", category:"Corporate",
+    title:"Understanding the Role of Contracts in Business Relationships",
+    summary:"A well-drafted contract does more than record an agreement — it allocates risk and provides a framework for the relationship.",
+    date:"2025-02-20", readingTime:"3 min read", author:"nana-mensah",
+    body:[
+      "Contracts serve two related purposes: they record what the parties have agreed, and they allocate the consequences if circumstances change. A contract that addresses only the first purpose may leave the parties exposed.",
+      "## Recording the bargain",
+      "Clear drafting of scope, price, and payment terms reduces the room for later disagreement. Ambiguity that seems harmless at the outset can become significant once a relationship is under strain.",
+      "## Allocating risk",
+      "Termination rights, limitations of liability, indemnities, and provisions dealing with delay or non-performance determine where losses fall if things go wrong. Parties should consider not only what is expected to happen but also what should happen if it does not.",
+      "## Resolving disagreements",
+      "A well-drafted contract sets out how disputes will be handled — whether through negotiation, mediation, arbitration, or the courts — and which law governs the agreement. Agreeing these mechanisms in advance can save considerable time and cost.",
+    ] },
+  { slug:"property-purchase-questions", category:"Property",
+    title:"Important Legal Questions to Consider Before Buying Property",
+    summary:"Property purchases require careful legal due diligence. These are the questions worth resolving before committing.",
+    date:"2025-01-28", readingTime:"4 min read", author:"kwame-asante",
+    body:[
+      "The legal due diligence stage of a property purchase is where risk is identified and, where possible, resolved. It should not be treated as a formality.",
+      "## Who owns the land?",
+      "Purchasers should establish that the vendor has good title and the authority to sell. Depending on the nature of the land, this may involve family, stool, or skin interests as well as registered title, and an official search at the Lands Commission is an important first step.",
+      "## Encumbrances and competing claims",
+      "Due diligence should confirm that the property is free of undisclosed mortgages, leases, or competing claims, and that it is not the subject of ongoing litigation.",
+      "## Consents and planning",
+      "Purchasers should verify that any required consents are in place and that existing or intended structures comply with applicable planning and building requirements.",
+      "## Completing the transaction",
+      "Once due diligence is satisfactory, the transfer documentation should be properly executed, stamped, and registered. A qualified legal professional should review the documentation before any payment is made.",
+    ] },
+];
+
+/* =========================================================
+   ARTWORK — inline SVG so the file runs with zero assets.
+   Swap any entry in IMG for a real image URL when available.
+   ========================================================= */
+const svgUri = (w, h, body) => "data:image/svg+xml;charset=utf-8," + encodeURIComponent(
+  `<svg xmlns='http://www.w3.org/2000/svg' width='${w}' height='${h}' viewBox='0 0 ${w} ${h}'>${body}</svg>`
+);
+
+function artPortico() {
+  const columns = [215, 309, 403, 497, 591, 685].map(c => `
+    <rect x='${c-26}' y='404' width='52' height='14'/>
+    <rect x='${c-18}' y='418' width='36' height='372'/>
+    <line x1='${c-6}' y1='424' x2='${c-6}' y2='784' stroke-opacity='0.35'/>
+    <line x1='${c+6}' y1='424' x2='${c+6}' y2='784' stroke-opacity='0.35'/>
+    <rect x='${c-24}' y='790' width='48' height='12'/>`).join("");
+  return svgUri(900, 1100, `
+    <defs><radialGradient id='g' cx='50%' cy='42%' r='50%'>
+      <stop offset='0' stop-color='#1f3a56'/><stop offset='1' stop-color='#142638'/>
+    </radialGradient></defs>
+    <rect width='900' height='1100' fill='url(#g)'/>
+    <g fill='none' stroke='#A58A60' stroke-width='1.5' stroke-opacity='0.75'>
+      <path d='M160 360 L450 196 L740 360 Z'/>
+      <path d='M220 346 L450 222 L680 346 Z' stroke-opacity='0.35'/>
+      <rect x='160' y='360' width='580' height='44'/>
+      <line x1='160' y1='382' x2='740' y2='382' stroke-opacity='0.35'/>
+      ${columns}
+      <rect x='150' y='802' width='600' height='16'/>
+      <rect x='130' y='818' width='640' height='16'/>
+      <rect x='110' y='834' width='680' height='16'/>
+    </g>
+    <text x='450' y='945' font-family='Georgia,serif' font-size='44' fill='#F8F6F1' text-anchor='middle' letter-spacing='14'>ASTER</text>
+    <text x='450' y='990' font-family='Helvetica,Arial,sans-serif' font-size='14' fill='#A58A60' text-anchor='middle' letter-spacing='6'>LEGAL CHAMBERS · ACCRA</text>`);
+}
+
+function artArches() {
+  const arches = [140, 330, 520].map(x => `
+    <path d='M${x} 800 V360 A70 70 0 0 1 ${x+140} 360 V800'/>
+    <path d='M${x+14} 800 V360 A56 56 0 0 1 ${x+126} 360 V800' stroke-opacity='0.18'/>`).join("");
+  return svgUri(800, 1000, `
+    <rect width='800' height='1000' fill='#e9e5dc'/>
+    <g fill='none' stroke='#142638' stroke-opacity='0.4' stroke-width='1.5'>
+      ${arches}
+      <path d='M90 800 H710'/>
+      <path d='M90 818 H710' stroke-opacity='0.2'/>
+    </g>
+    <line x1='370' y1='890' x2='430' y2='890' stroke='#A58A60' stroke-width='2'/>`);
+}
+
+function artMonogram(name) {
+  const parts = name.split(/\s+/);
+  const initials = (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+  return svgUri(600, 750, `
+    <rect width='600' height='750' fill='#e9e5dc'/>
+    <rect x='28' y='28' width='544' height='694' fill='none' stroke='#142638' stroke-opacity='0.14'/>
+    <text x='300' y='375' font-family='Georgia,serif' font-size='150' fill='#142638' text-anchor='middle' dominant-baseline='central'>${esc(initials)}</text>
+    <line x1='270' y1='490' x2='330' y2='490' stroke='#A58A60' stroke-width='2'/>`);
+}
+
+function artCover(category, glyph, tone) {
+  const t = {
+    navy:  { bg:"#142638", fg:"#A58A60", label:"#F8F6F1" },
+    sand:  { bg:"#d6cfc0", fg:"#142638", label:"#142638" },
+    stone: { bg:"#e9e5dc", fg:"#A58A60", label:"#142638" },
+  }[tone];
+  return svgUri(800, 600, `
+    <rect width='800' height='600' fill='${t.bg}'/>
+    <rect x='28' y='28' width='744' height='544' fill='none' stroke='${t.label}' stroke-opacity='0.15'/>
+    <text x='400' y='300' font-family='Georgia,serif' font-size='240' fill='${t.fg}' fill-opacity='0.85' text-anchor='middle' dominant-baseline='central'>${esc(glyph)}</text>
+    <text x='64' y='92' font-family='Helvetica,Arial,sans-serif' font-size='16' fill='${t.label}' fill-opacity='0.75' letter-spacing='5'>${esc(category.toUpperCase())}</text>`);
+}
+
+/* =========================================================
+   HELPERS
+   ========================================================= */
+const $ = (sel, ctx = document) => ctx.querySelector(sel);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+// Format in UTC so a date-only ISO string never shifts a day in western timezones.
+const fmtDate = (iso) => new Date(iso).toLocaleDateString("en-GB", { day:"numeric", month:"long", year:"numeric", timeZone:"UTC" });
+const getPractice = (slug) => PRACTICE_AREAS.find(p => p.slug === slug);
+const getTeam = (slug) => TEAM.find(t => t.slug === slug);
+const getArticle = (slug) => ARTICLES.find(a => a.slug === slug);
+const hoursHtml = () => FIRM.hours.map(h => `${esc(h.days)}: ${esc(h.hours)}`).join("<br>");
+const addressHtml = () => `${esc(FIRM.address.line1)}<br>${esc(FIRM.address.line2)}<br>${esc(FIRM.address.country)}`;
+const mapEmbed = () => `<div class="location__map"><iframe src="${FIRM.map.embedUrl}" title="Map showing the office location in Ridge, Accra" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>`;
+
+const IMG = {
+  hero: artPortico(),
+  about: artArches(),
+};
+TEAM.forEach(t => { IMG[t.slug] = artMonogram(t.name); });
+ARTICLES.forEach((a, i) => { IMG[a.slug] = artCover(a.category, ["§", "&", "¶"][i % 3], ["navy", "sand", "stone"][i % 3]); });
+
+/* =========================================================
+   SHARED COMPONENTS
+   ========================================================= */
+const breadcrumb = (...crumbs) => `
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="#/">Home</a>${crumbs.map(([label, path]) =>
+    `<span class="breadcrumb__sep" aria-hidden="true">/</span>${path ? `<a href="#${path}">${esc(label)}</a>` : `<span aria-current="page">${esc(label)}</span>`}`
+  ).join("")}</nav>`;
+
+const pageHeader = ({ crumbs, eyebrow, title, lead, meta }) => `
+  <section class="page-header">
+    <div class="container">
+      ${breadcrumb(...crumbs)}
+      ${eyebrow ? `<p class="eyebrow">${esc(eyebrow)}</p>` : ""}
+      <h1>${esc(title)}</h1>
+      ${lead ? `<p class="lead">${esc(lead)}</p>` : ""}
+      ${meta ? `<div class="page-header__meta">${meta.map(m => `<span>${esc(m)}</span>`).join("")}</div>` : ""}
+    </div>
+  </section>`;
+
+const sectionHead = (eyebrow, title, lead) => `
+  <div class="section-head">
+    <p class="eyebrow">${esc(eyebrow)}</p>
+    <h2>${esc(title)}</h2>
+    ${lead ? `<p class="lead">${esc(lead)}</p>` : ""}
+  </div>`;
+
+const practiceGrid = () => `
+  <div class="practice-grid">
+    ${PRACTICE_AREAS.map(p => `
+      <a class="practice-card" href="#/practice-areas/${p.slug}">
+        <span class="practice-card__number">${p.number}</span>
+        <span class="practice-card__title">${esc(p.title)}</span>
+        <span class="practice-card__summary">${esc(p.summary)}</span>
+        <span class="practice-card__arrow" aria-hidden="true">→</span>
+      </a>`).join("")}
+  </div>`;
+
+const principlesGrid = () => `
+  <div class="principles">
+    ${PRINCIPLES.map(([n, t, d]) => `
+      <div class="principle">
+        <span class="principle__number">${n}</span>
+        <h3>${esc(t)}</h3>
+        <p>${esc(d)}</p>
+      </div>`).join("")}
+  </div>`;
+
+const teamGrid = () => `
+  <div class="team-grid">
+    ${TEAM.map(t => `
+      <a class="team-card" href="#/people/${t.slug}">
+        <div class="team-card__photo"><img src="${IMG[t.slug]}" alt="" width="600" height="750" loading="lazy" /></div>
+        <div class="team-card__name">${esc(t.name)}</div>
+        <div class="team-card__title">${esc(t.title)}</div>
+        <div class="team-card__areas">${t.practiceAreas.map(s => getPractice(s)?.title).filter(Boolean).map(esc).join(" · ")}</div>
+      </a>`).join("")}
+  </div>`;
+
+const insightsGrid = () => `
+  <div class="insights-grid">
+    ${ARTICLES.map(a => `
+      <a class="insight-card" href="#/insights/${a.slug}">
+        <div class="insight-card__image"><img src="${IMG[a.slug]}" alt="" width="800" height="600" loading="lazy" /></div>
+        <div class="insight-card__category">${esc(a.category)}</div>
+        <div class="insight-card__title">${esc(a.title)}</div>
+        <div class="insight-card__summary">${esc(a.summary)}</div>
+        <div class="insight-card__meta">${fmtDate(a.date)} · ${esc(a.readingTime)}</div>
+      </a>`).join("")}
+  </div>`;
+
+const ctaSection = (title, text, { call = false } = {}) => `
+  <section class="cta">
+    <div class="container">
+      <p class="eyebrow">Get in Touch</p>
+      <h2>${esc(title)}</h2>
+      <p>${esc(text)}</p>
+      <div class="cta__actions">
+        <a href="#/contact" class="btn btn--inverse">Request a Consultation</a>
+        ${call ? `<a href="${FIRM.phoneHref}" class="btn btn--outline-light">Call the Office</a>` : ""}
+      </div>
+    </div>
+  </section>`;
+
+/* =========================================================
+   LAYOUT PARTS
+   ========================================================= */
+function renderNav() {
+  const links = FIRM.nav.map(n => `<a href="#${n.path}" data-path="${n.path}">${esc(n.label)}</a>`).join("");
+  $("#nav-desktop").innerHTML = links;
+  $("#mobile-nav").innerHTML = links;
+
+  $("#footer-explore").innerHTML = FIRM.nav.filter(n => n.path !== "/")
+    .map(n => `<li><a href="#${n.path}">${esc(n.label)}</a></li>`).join("");
+
+  $("#footer-services").innerHTML = PRACTICE_AREAS.slice(0, 5).map(p =>
+    `<li><a href="#/practice-areas/${p.slug}">${esc(p.title)}</a></li>`
+  ).join("");
+
+  $("#copyright").textContent = `© ${new Date().getFullYear()} ${FIRM.name}. All rights reserved.`;
+}
+
+function updateActiveNav(path) {
+  document.querySelectorAll("#nav-desktop a, #mobile-nav a").forEach(a => {
+    const p = a.dataset.path;
+    const match = p === path || (p !== "/" && path.startsWith(p + "/"));
+    a.classList.toggle("is-active", match);
+    if (match) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+}
+
+/* =========================================================
+   PAGE TEMPLATES — each returns { title, html }
+   ========================================================= */
+function pageHome() {
+  return { title: null, html: `
+    <section class="hero">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Independent Legal Counsel · Accra, Ghana</p>
+          <h1>Clear Counsel. Confident Decisions.</h1>
+          <p class="lead">Practical legal guidance for businesses, institutions, and individuals. We combine careful legal analysis with a clear understanding of our clients' objectives to help them navigate complex matters with confidence.</p>
+          <div class="hero__actions">
+            <a href="#/contact" class="btn btn--primary">Request a Consultation</a>
+            <a href="#/practice-areas" class="btn btn--secondary">Explore Our Practice Areas</a>
+          </div>
+          <div class="hero__meta">
+            <span>Ridge, Accra</span>
+            <span>Businesses, Institutions &amp; Individuals</span>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="${IMG.hero}" alt="" width="900" height="1100" fetchpriority="high" />
+        </div>
+      </div>
+    </section>
+
+    <section class="trust" aria-label="Areas of focus">
+      <div class="container trust__inner">
+        <p class="trust__label">Legal clarity for the decisions that matter</p>
+        <div class="trust__items">
+          <span>Corporate</span><span>Disputes</span><span>Property</span><span>Advisory</span><span>Private Client</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="about">
+          <div class="about__media">
+            <img src="${IMG.about}" alt="" width="800" height="1000" loading="lazy" />
+          </div>
+          <div class="about__body">
+            <p class="eyebrow">About the Firm</p>
+            <h2>Sound Legal Judgment. A More Personal Approach.</h2>
+            <p class="lead">Every legal matter has its own circumstances, priorities, and consequences. Our approach begins with understanding the people and organisations we represent, identifying the issues that matter most, and providing considered guidance at every stage.</p>
+            <p class="muted">We are committed to clear communication, careful preparation, professional discretion, and practical advice. Our work is grounded in a close understanding of each client's objectives — not a template.</p>
+            <a href="#/about" class="link">Discover Our Approach</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ivory">
+      <div class="container">
+        ${sectionHead("Our Expertise", "Legal Services Built Around Your Needs.", "Explore our areas of practice and discover how we approach the legal questions that affect your business, property, and personal affairs.")}
+        ${practiceGrid()}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        ${sectionHead("Our Approach", "Principles That Guide Our Work.")}
+        ${principlesGrid()}
+      </div>
+    </section>
+
+    <section class="section section--ivory">
+      <div class="container">
+        ${sectionHead("Our People", "The Lawyers Behind the Practice.")}
+        ${teamGrid()}
+        <p class="section-foot"><a href="#/people" class="link">Meet Our People</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        ${sectionHead("Insights & Perspectives", "Perspectives on the Legal Issues That Matter.")}
+        ${insightsGrid()}
+        <p class="section-foot"><a href="#/insights" class="link">View All Insights</a></p>
+      </div>
+    </section>
+
+    ${ctaSection("Let's Discuss Your Legal Needs.", "Whether you are planning a business transaction, navigating a legal concern, or seeking clarity on your next steps, begin with a conversation about your circumstances.", { call: true })}
+
+    <section class="section">
+      <div class="container">
+        ${sectionHead("Visit Our Office", "A Convenient Location in Accra.")}
+        <div class="location">
+          <div class="location__info">
+            <div class="location__block">
+              <h3>Address</h3>
+              <p>${esc(FIRM.name)}<br>${addressHtml()}</p>
+            </div>
+            <div class="location__block">
+              <h3>Office Hours</h3>
+              <p>${hoursHtml()}</p>
+            </div>
+            <div class="location__block">
+              <h3>Contact</h3>
+              <p><a href="${FIRM.phoneHref}">${esc(FIRM.phone)}</a><br><a href="mailto:${FIRM.email}">${esc(FIRM.email)}</a></p>
+            </div>
+            <div><a href="${FIRM.map.directionsUrl}" target="_blank" rel="noopener" class="btn btn--secondary">Get Directions</a></div>
+          </div>
+          ${mapEmbed()}
+        </div>
+      </div>
+    </section>
+  ` };
+}
+
+function pageAbout() {
+  return { title: "Our Firm", html: `
+    ${pageHeader({
+      crumbs: [["Our Firm"]],
+      eyebrow: "About the Firm",
+      title: "Sound Legal Judgment. A More Personal Approach.",
+      lead: "Aster Legal Chambers is an independent legal practice based in Accra, Ghana. We advise businesses, institutions, and individuals on the legal questions that shape their decisions.",
+    })}
+
+    <section class="section">
+      <div class="container">
+        <div class="about">
+          <div class="about__body">
+            <p class="eyebrow">Our Philosophy</p>
+            <h2>Considered Advice, Delivered With Care.</h2>
+            <p class="lead">Every legal matter has its own circumstances, priorities, and consequences. Our approach begins with understanding the people and organisations we represent, identifying the issues that matter most, and providing considered guidance at every stage.</p>
+            <p class="muted">We believe that good legal advice is inseparable from good communication. We take the time to explain the legal position clearly, to set out the available options, and to help clients make informed decisions about their circumstances.</p>
+          </div>
+          <div class="about__media">
+            <img src="${IMG.about}" alt="" width="800" height="1000" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ivory">
+      <div class="container">
+        ${sectionHead("Who We Advise", "Guidance for Every Kind of Client.")}
+        <div class="audience-grid">
+          <div class="audience">
+            <h3>Businesses</h3>
+            <p>From growing companies to established enterprises, we advise on the agreements, structures, and decisions that shape commercial operations.</p>
+          </div>
+          <div class="audience">
+            <h3>Institutions</h3>
+            <p>We support boards, associations, and organisations on governance, regulatory, and contractual matters.</p>
+          </div>
+          <div class="audience">
+            <h3>Individuals &amp; Families</h3>
+            <p>We advise private clients on property, succession, and personal affairs with discretion and care.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        ${sectionHead("Our Approach", "What Clients Can Expect.")}
+        ${principlesGrid()}
+      </div>
+    </section>
+
+    ${ctaSection("Let's Discuss Your Legal Needs.", "Begin with a conversation about your circumstances, and we will advise on the next steps.")}
+  ` };
+}
+
+function pagePracticeAreas() {
+  return { title: "Practice Areas", html: `
+    ${pageHeader({
+      crumbs: [["Practice Areas"]],
+      eyebrow: "Our Expertise",
+      title: "Legal Services Built Around Your Needs.",
+      lead: "Explore our areas of practice and discover how we approach the legal questions that affect your business, property, and personal affairs.",
+    })}
+
+    <section class="section">
+      <div class="container">${practiceGrid()}</div>
+    </section>
+
+    ${ctaSection("Not Sure Where to Begin?", "If your circumstances do not fit neatly into one of these areas, a conversation is often the best place to start.")}
+  ` };
+}
+
+function pagePracticeAreaDetail(slug) {
+  const p = getPractice(slug);
+  if (!p) return pageNotFound();
+  const related = p.related.map(getPractice).filter(Boolean);
+  const lawyers = TEAM.filter(t => t.practiceAreas.includes(p.slug));
+  return { title: p.title, html: `
+    ${pageHeader({
+      crumbs: [["Practice Areas", "/practice-areas"], [p.title]],
+      eyebrow: `Practice Area ${p.number}`,
+      title: p.title,
+      lead: p.summary,
+    })}
+
+    <div class="container">
+      <div class="detail-layout">
+        <div class="detail-body">
+          <p>${esc(p.intro)}</p>
+          <h2>Typical Matters</h2>
+          <ul>${p.matters.map(m => `<li>${esc(m)}</li>`).join("")}</ul>
+          <h2>Our Approach</h2>
+          <p>${esc(p.approach)}</p>
+          <div class="disclaimer-box">The content on this page is for general information only and does not constitute legal advice.</div>
+        </div>
+        <aside class="detail-sidebar">
+          ${lawyers.length ? `
+          <div class="sidebar-card">
+            <h3>Key Contacts</h3>
+            <div class="sidebar-list">
+              ${lawyers.map(t => `<a href="#/people/${t.slug}">${esc(t.name)}</a>`).join("")}
+            </div>
+          </div>` : ""}
+          <div class="sidebar-card">
+            <h3>Related Practice Areas</h3>
+            <div class="sidebar-list">
+              ${related.map(r => `<a href="#/practice-areas/${r.slug}">${esc(r.title)}</a>`).join("")}
+            </div>
+          </div>
+          <div class="sidebar-card sidebar-card--navy">
+            <h3>Speak With Us</h3>
+            <p>Begin with a conversation about your circumstances.</p>
+            <a href="#/contact" class="btn btn--inverse">Request a Consultation</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  ` };
+}
+
+function pagePeople() {
+  return { title: "Our People", html: `
+    ${pageHeader({
+      crumbs: [["Our People"]],
+      eyebrow: "Our People",
+      title: "The Lawyers Behind the Practice.",
+      lead: "Our team brings together practitioners across our core areas of practice, united by a commitment to clear, considered advice.",
+    })}
+
+    <section class="section">
+      <div class="container">${teamGrid()}</div>
+    </section>
+
+    ${ctaSection("Speak With Our Team.", "Tell us about your circumstances and we will connect you with the right lawyer.")}
+  ` };
+}
+
+function pagePersonDetail(slug) {
+  const t = getTeam(slug);
+  if (!t) return pageNotFound();
+  const areas = t.practiceAreas.map(getPractice).filter(Boolean);
+  return { title: t.name, html: `
+    ${pageHeader({
+      crumbs: [["Our People", "/people"], [t.name]],
+      eyebrow: "Our People",
+      title: t.name,
+      lead: t.title,
+    })}
+
+    <div class="container">
+      <div class="profile">
+        <div class="profile__photo">
+          <img src="${IMG[t.slug]}" alt="" width="600" height="750" />
+        </div>
+        <div class="detail-body">
+          ${t.bio.map(p => `<p>${esc(p)}</p>`).join("")}
+          <h2 class="label-heading" style="margin:1rem 0 0;">Practice Areas</h2>
+          <div class="sidebar-list">
+            ${areas.map(pa => `<a href="#/practice-areas/${pa.slug}">${esc(pa.title)}</a>`).join("")}
+          </div>
+          <p style="margin-top:1rem;"><a href="#/contact" class="btn btn--primary">Request a Consultation</a></p>
+        </div>
+      </div>
+    </div>
+  ` };
+}
+
+function pageInsights() {
+  return { title: "Insights", html: `
+    ${pageHeader({
+      crumbs: [["Insights"]],
+      eyebrow: "Insights & Perspectives",
+      title: "Perspectives on the Legal Issues That Matter.",
+      lead: "Notes and commentary on the legal questions that affect our clients' decisions.",
+    })}
+
+    <section class="section">
+      <div class="container">${insightsGrid()}</div>
+    </section>
+  ` };
+}
+
+function pageArticleDetail(slug) {
+  const a = getArticle(slug);
+  if (!a) return pageNotFound();
+  const author = getTeam(a.author);
+  return { title: a.title, html: `
+    ${pageHeader({
+      crumbs: [["Insights", "/insights"], [a.title]],
+      eyebrow: a.category,
+      title: a.title,
+      meta: [fmtDate(a.date), a.readingTime, ...(author ? [`By ${author.name}`] : [])],
+    })}
+
+    <div class="container">
+      <article class="article-layout">
+        <div class="article-body">
+          ${a.body.map(b => b.startsWith("## ") ? `<h2>${esc(b.slice(3))}</h2>` : `<p>${esc(b)}</p>`).join("")}
+        </div>
+        ${author ? `
+        <a class="article-author" href="#/people/${author.slug}">
+          <img src="${IMG[author.slug]}" alt="" width="56" height="56" />
+          <div>
+            <div class="article-author__name">${esc(author.name)}</div>
+            <div class="article-author__title">${esc(author.title)}</div>
+          </div>
+        </a>` : ""}
+        <div class="disclaimer-box">This article is provided for general information only and does not constitute legal advice. Please consult a qualified legal professional about your specific circumstances.</div>
+      </article>
+    </div>
+  ` };
+}
+
+function pageContact() {
+  const areaOptions = PRACTICE_AREAS.map(p => `<option value="${esc(p.title)}">${esc(p.title)}</option>`).join("");
+  return { title: "Contact", html: `
+    ${pageHeader({
+      crumbs: [["Contact"]],
+      eyebrow: "Contact",
+      title: "Begin With a Conversation.",
+      lead: "Whether you are planning a business transaction, navigating a legal concern, or seeking clarity on your next steps, contact us to discuss your circumstances.",
+    })}
+
+    <div class="container">
+      <div class="form-layout">
+        <div>
+          <div class="form-intro">
+            <h2>Send an Enquiry</h2>
+            <p class="muted">Fields marked with <span style="color:var(--bronze-ink);">*</span> are required.</p>
+          </div>
+
+          <div class="notice">
+            Please do not include confidential, privileged, or highly sensitive information in this form. Submitting an enquiry does not create a lawyer-client relationship.
+          </div>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+
+          <form class="form" id="consult-form" novalidate>
+            <div class="field">
+              <label for="full-name">Full name <span class="req">*</span></label>
+              <input type="text" id="full-name" name="fullName" autocomplete="name" required />
+              <span class="field-error">Please enter your full name.</span>
+            </div>
+            <div class="field">
+              <label for="email">Email address <span class="req">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required />
+              <span class="field-error">Please enter a valid email address.</span>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="phone">Telephone <span class="optional">(optional)</span></label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" />
+              </div>
+              <div class="field">
+                <label for="organisation">Organisation <span class="optional">(optional)</span></label>
+                <input type="text" id="organisation" name="organisation" autocomplete="organization" />
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="area">Area of legal assistance <span class="req">*</span></label>
+                <select id="area" name="area" required>
+                  <option value="">Please select…</option>
+                  ${areaOptions}
+                  <option value="Other">Other</option>
+                </select>
+                <span class="field-error">Please select an area of assistance.</span>
+              </div>
+              <div class="field">
+                <label for="contact-method">Preferred contact method <span class="req">*</span></label>
+                <select id="contact-method" name="contactMethod" required>
+                  <option value="">Please select…</option>
+                  <option value="Email">Email</option>
+                  <option value="Telephone">Telephone</option>
+                </select>
+                <span class="field-error">Please select a preferred contact method.</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Brief description of the enquiry <span class="req">*</span></label>
+              <textarea id="message" name="message" required></textarea>
+              <span class="field-error">Please provide a brief description.</span>
+            </div>
+            <div class="field">
+              <div class="checkbox-row">
+                <input type="checkbox" id="consent" name="consent" required />
+                <label for="consent">I understand that submitting this enquiry does not establish a lawyer-client relationship, and I consent to being contacted about this enquiry.</label>
+              </div>
+              <span class="field-error">Please acknowledge this notice to continue.</span>
+            </div>
+            <div>
+              <button type="submit" class="btn btn--primary" id="submit-btn">Submit Enquiry</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-info">
+          <div class="contact-info__block">
+            <h3 class="label-heading">Office</h3>
+            <p>${addressHtml()}</p>
+          </div>
+          <div class="contact-info__block">
+            <h3 class="label-heading">Telephone</h3>
+            <p><a href="${FIRM.phoneHref}">${esc(FIRM.phone)}</a></p>
+          </div>
+          <div class="contact-info__block">
+            <h3 class="label-heading">Email</h3>
+            <p><a href="mailto:${FIRM.email}">${esc(FIRM.email)}</a></p>
+          </div>
+          <div class="contact-info__block">
+            <h3 class="label-heading">Office Hours</h3>
+            <p>${hoursHtml()}</p>
+          </div>
+          <div class="contact-info__block">
+            <h3 class="label-heading">Find Us</h3>
+            ${mapEmbed()}
+            <a href="${FIRM.map.directionsUrl}" target="_blank" rel="noopener" class="link">Get Directions</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  ` };
+}
+
+function pagePrivacy() {
+  return { title: "Privacy Policy", html: `
+    ${pageHeader({
+      crumbs: [["Privacy Policy"]],
+      title: "Privacy Policy",
+      lead: "This policy describes the limited information collected through this website and how it is used.",
+    })}
+    <div class="container">
+      <div class="article-layout article-body">
+        <h2>Information We Collect</h2>
+        <p>If you submit a consultation enquiry, we collect the information you provide in the form: your name, email address, and any optional telephone number, organisation name, and description you choose to include.</p>
+        <h2>How We Use Information</h2>
+        <p>Information submitted through the enquiry form is used to respond to your enquiry and to communicate with you about your circumstances. We do not use this information for marketing purposes without your consent.</p>
+        <h2>Confidentiality</h2>
+        <p>Submitting an enquiry through this website does not create a lawyer-client relationship and does not establish any obligation of confidentiality on the part of the firm. Please do not include confidential or privileged information in your enquiry.</p>
+        <h2>Retention</h2>
+        <p>Information submitted through the enquiry form is retained only as long as necessary to respond to your enquiry, unless a longer retention period is required by law or by the commencement of a professional relationship.</p>
+        <h2>Your Rights</h2>
+        <p>You may request access to, correction of, or deletion of your personal information by contacting <a href="mailto:${FIRM.email}">${esc(FIRM.email)}</a>.</p>
+      </div>
+    </div>
+  ` };
+}
+
+function pageDisclaimer() {
+  return { title: "Legal Disclaimer", html: `
+    ${pageHeader({
+      crumbs: [["Legal Disclaimer"]],
+      title: "Legal Disclaimer",
+      lead: "Important information about the content of this website and how it should be used.",
+    })}
+    <div class="container">
+      <div class="article-layout article-body">
+        <h2>General Information Only</h2>
+        <p>The content of this website is provided for general information only. It does not constitute legal advice and should not be relied upon as a substitute for advice on your specific circumstances.</p>
+        <h2>No Lawyer-Client Relationship</h2>
+        <p>Submitting an enquiry through this website does not create a lawyer-client relationship. A lawyer-client relationship is established only after the firm has agreed to act and confirmed the terms of engagement in writing.</p>
+        <h2>Jurisdiction</h2>
+        <p>The information on this website is intended for a general audience and may not reflect the law of every jurisdiction. Legal advice should be sought in relation to your specific circumstances and jurisdiction.</p>
+        <h2>Accessibility</h2>
+        <p>We aim to make this website usable by all visitors. If you encounter difficulty accessing any part of the site, please contact us at <a href="mailto:${FIRM.email}">${esc(FIRM.email)}</a>.</p>
+      </div>
+    </div>
+  ` };
+}
+
+function pageNotFound() {
+  return { title: "Page Not Found", html: `
+    <section class="error-page">
+      <p class="eyebrow">Page Not Found</p>
+      <h1>404</h1>
+      <p class="lead" style="max-width:40ch;">The page you are looking for could not be found.</p>
+      <a href="#/" class="btn btn--primary">Return Home</a>
+    </section>
+  ` };
+}
+
+/* =========================================================
+   FORM HANDLING
+   ========================================================= */
+function initForm() {
+  const form = $("#consult-form");
+  if (!form) return;
+  const status = $("#form-status");
+  const submitBtn = $("#submit-btn");
+
+  const validateField = (field) => {
+    const input = field.querySelector("input, select, textarea");
+    if (!input || !input.required) return true;
+    let valid;
+    if (input.type === "checkbox") {
+      valid = input.checked;
+    } else if (input.type === "email") {
+      valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim());
+    } else {
+      valid = input.value.trim() !== "";
+    }
+    field.classList.toggle("has-error", !valid);
+    input.setAttribute("aria-invalid", String(!valid));
+    return valid;
+  };
+
+  form.querySelectorAll(".field").forEach(f => {
+    const input = f.querySelector("input, select, textarea");
+    if (!input) return;
+    const error = f.querySelector(".field-error");
+    if (error) {
+      error.id = `${input.id}-error`;
+      input.setAttribute("aria-describedby", error.id);
+    }
+    input.addEventListener("blur", () => validateField(f));
+    input.addEventListener(input.type === "checkbox" || input.tagName === "SELECT" ? "change" : "input", () => {
+      if (f.classList.contains("has-error")) validateField(f);
+    });
+  });
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const fields = [...form.querySelectorAll(".field")];
+    const valid = fields.map(validateField).every(Boolean);
+    if (!valid) {
+      form.querySelector(".field.has-error input, .field.has-error select, .field.has-error textarea")?.focus();
+      status.className = "form-status is-error";
+      status.textContent = "Please correct the highlighted fields and try again.";
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Submitting…";
+
+    // DEMO MODE — no backend is configured.
+    // Replace this block with a real fetch() to your endpoint before launch.
+    setTimeout(() => {
+      status.className = "form-status is-success";
+      status.innerHTML = "<strong>Thank you.</strong> Your enquiry has been received and a member of our team will be in touch shortly.";
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Submit Enquiry";
+      form.reset();
+      status.scrollIntoView({ block: "center" });
+    }, 600);
+  });
+}
+
+/* =========================================================
+   ROUTER
+   ========================================================= */
+const ROUTES = [
+  [/^\/$/, pageHome],
+  [/^\/about$/, pageAbout],
+  [/^\/practice-areas$/, pagePracticeAreas],
+  [/^\/practice-areas\/([^/]+)$/, pagePracticeAreaDetail],
+  [/^\/people$/, pagePeople],
+  [/^\/people\/([^/]+)$/, pagePersonDetail],
+  [/^\/insights$/, pageInsights],
+  [/^\/insights\/([^/]+)$/, pageArticleDetail],
+  [/^\/contact$/, pageContact],
+  [/^\/privacy$/, pagePrivacy],
+  [/^\/disclaimer$/, pageDisclaimer],
+];
+
+let firstRender = true;
+
+function route() {
+  const path = window.location.hash.replace(/^#/, "").split("?")[0].replace(/\/+$/, "") || "/";
+  let page = null;
+  for (const [pattern, render] of ROUTES) {
+    const match = path.match(pattern);
+    if (match) { page = render(...match.slice(1)); break; }
+  }
+  page ||= pageNotFound();
+
+  const main = $("#main");
+  main.innerHTML = page.html;
+  updateActiveNav(path);
+  document.title = page.title ? `${page.title} — ${FIRM.name}` : `${FIRM.name} — ${FIRM.descriptor}, Accra`;
+  initForm();
+
+  // Jump (not smooth-scroll) to the top on page change.
+  const root = document.documentElement;
+  root.style.scrollBehavior = "auto";
+  window.scrollTo(0, 0);
+  root.style.scrollBehavior = "";
+
+  // Move focus to the new content for keyboard and screen-reader users.
+  if (!firstRender) main.focus({ preventScroll: true });
+  firstRender = false;
+}
+
+/* =========================================================
+   CHROME (header scroll, skip link, mobile menu)
+   ========================================================= */
+function initChrome() {
+  const header = $("#header");
+  const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 8);
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  // The router owns the hash, so the skip link must not change it.
+  $("#skip-link").addEventListener("click", (e) => {
+    e.preventDefault();
+    $("#main").focus();
+  });
+
+  const trigger = $("#mobile-trigger");
+  const menu = $("#mobile-menu");
+  const closeBtn = $("#mobile-close");
+
+  const openMenu = () => {
+    menu.classList.add("is-open");
+    trigger.setAttribute("aria-expanded", "true");
+    document.body.style.overflow = "hidden";
+    closeBtn.focus();
+  };
+  const closeMenu = (restoreFocus = true) => {
+    if (!menu.classList.contains("is-open")) return;
+    menu.classList.remove("is-open");
+    trigger.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = "";
+    if (restoreFocus) trigger.focus();
+  };
+
+  trigger.addEventListener("click", openMenu);
+  closeBtn.addEventListener("click", () => closeMenu());
+  menu.addEventListener("click", (e) => { if (e.target.closest("a")) closeMenu(false); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeMenu(); });
+  window.matchMedia("(min-width: 1100px)").addEventListener("change", (e) => { if (e.matches) closeMenu(false); });
+}
+
+/* =========================================================
+   INIT
+   ========================================================= */
+document.addEventListener("DOMContentLoaded", () => {
+  renderNav();
+  initChrome();
+  route();
+});
+window.addEventListener("hashchange", route);
+</script>
+</body>
+</html>
